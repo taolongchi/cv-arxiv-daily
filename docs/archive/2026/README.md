@@ -1,16 +1,16 @@
 ## Archive 2026
-> 1186 papers
+> 1258 papers
 
 |Keyword|Papers|
 |---|---|
-|[SLAM](./SLAM.md)|243|
-|[SFM](./SFM.md)|141|
-|[Visual Localization](./Visual-Localization.md)|227|
-|[Keypoint Detection](./Keypoint-Detection.md)|45|
-|[Image Matching](./Image-Matching.md)|74|
-|[NeRF](./NeRF.md)|147|
-|[Gaussian Splatting](./Gaussian-Splatting.md)|77|
-|[3D Reconstruction](./3D-Reconstruction.md)|75|
-|[World Model](./World-Model.md)|77|
-|[VLA and VLN](./VLA-and-VLN.md)|80|
+|[SLAM](./SLAM.md)|252|
+|[SFM](./SFM.md)|147|
+|[Visual Localization](./Visual-Localization.md)|235|
+|[Keypoint Detection](./Keypoint-Detection.md)|46|
+|[Image Matching](./Image-Matching.md)|77|
+|[NeRF](./NeRF.md)|152|
+|[Gaussian Splatting](./Gaussian-Splatting.md)|87|
+|[3D Reconstruction](./3D-Reconstruction.md)|85|
+|[World Model](./World-Model.md)|87|
+|[VLA and VLN](./VLA-and-VLN.md)|90|
 
