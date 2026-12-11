@@ -1,8 +1,18 @@
 ## 3D Reconstruction (2026)
-> 95 papers, [archive 2026](./README.md)
+> 105 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction**|Sk. Sabit Bin Mosaddek et.al.|[2612.16139](http://arxiv.org/abs/2612.16139)|<span class="null">—</span>|
+|**2026-12-10**|**Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models**|Zhengqing Wang et.al.|[2612.15965](http://arxiv.org/abs/2612.15965)|<span class="null">—</span>|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](http://arxiv.org/abs/2612.15485)|<span class="null">—</span>|
+|**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210](http://arxiv.org/abs/2612.15210)|<span class="null">—</span>|
+|**2026-12-09**|**Latent Geometry Compression for Spatially Intelligent Multimodal LLMs**|Davide Caffagni et.al.|[2612.15037](http://arxiv.org/abs/2612.15037)|<span class="null">—</span>|
+|**2026-12-09**|**Pictorial Bias in Two-View Feed-Forward 3D Reconstruction**|Yuhe Hu et.al.|[2612.14400](http://arxiv.org/abs/2612.14400)|<span class="null">—</span>|
+|**2026-12-09**|**ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models**|Ryan Lu et.al.|[2612.14391](http://arxiv.org/abs/2612.14391)|<span class="null">—</span>|
+|**2026-12-08**|**VGGT- $Δ$ : 3D Change Detection Made Easy**|Elías Masquil et.al.|[2612.12912](http://arxiv.org/abs/2612.12912)|<span class="null">—</span>|
+|**2026-12-07**|**SAM 4D: Temporally Coherent Online Object Reconstruction**|Artur Jesslen et.al.|[2612.12129](http://arxiv.org/abs/2612.12129)|<span class="null">—</span>|
+|**2026-12-08**|**LoopViM: Looped Visual Memory Transformer**|Xingyu Chen et.al.|[2612.11715](http://arxiv.org/abs/2612.11715)|**[link](https://github.com/Inception3D/LoopViM)**|
 |**2026-12-03**|**Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion**|Baoshan Song et.al.|[2612.06050](http://arxiv.org/abs/2612.06050)|<span class="null">—</span>|
 |**2026-12-03**|**Feature-Mesh: Semantic Mesh Reconstruction for Open-Vocabulary 3D Segmentation within One Minute**|Zhen Ling et.al.|[2612.04966](http://arxiv.org/abs/2612.04966)|<span class="null">—</span>|
 |**2026-12-02**|**TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction**|Duochao Shi et.al.|[2612.04347](http://arxiv.org/abs/2612.04347)|**[link](https://github.com/aim-uofa/TTT-Drive)**|

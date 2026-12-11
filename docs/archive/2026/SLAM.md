@@ -1,8 +1,18 @@
 ## SLAM (2026)
-> 262 papers, [archive 2026](./README.md)
+> 272 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Quantised GBP: Information Theoretic Compression For Multi-Robot Communication**|Tom Yates et.al.|[2612.17096](http://arxiv.org/abs/2612.17096)|<span class="null">—</span>|
+|**2026-12-09**|**SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM**|Chungjae Choe et.al.|[2612.14392](http://arxiv.org/abs/2612.14392)|<span class="null">—</span>|
+|**2026-12-09**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Zetian Song et.al.|[2612.14377](http://arxiv.org/abs/2612.14377)|**[link](https://github.com/kaname-madoka18/MobileRUA)**|
+|**2026-12-08**|**Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data**|Jui-Te Huang et.al.|[2612.14077](http://arxiv.org/abs/2612.14077)|<span class="null">—</span>|
+|**2026-12-08**|**C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots**|Sumin Hu et.al.|[2612.13812](http://arxiv.org/abs/2612.13812)|<span class="null">—</span>|
+|**2026-12-08**|**AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes**|Nathan Shankar et.al.|[2612.13533](http://arxiv.org/abs/2612.13533)|<span class="null">—</span>|
+|**2026-12-08**|**Journey Dataset: Connecting Scenes and Motion Along a 400km Walk**|Nedko Savov et.al.|[2612.12714](http://arxiv.org/abs/2612.12714)|<span class="null">—</span>|
+|**2026-12-07**|**The Lunar Underground eXplorer (LUX) Mission Concept**|Gilly Elor et.al.|[2612.11968](http://arxiv.org/abs/2612.11968)|<span class="null">—</span>|
+|**2026-12-07**|**FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery**|Ti Wang et.al.|[2612.11369](http://arxiv.org/abs/2612.11369)|**[link](https://github.com/AdaptiveMotorControlLab/FootAnchor)**|
+|**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|<span class="null">—</span>|
 |**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|<span class="null">—</span>|
 |**2026-12-03**|**SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**|Yuzheng Liu et.al.|[2612.05911](http://arxiv.org/abs/2612.05911)|**[link](https://github.com/PKU-VCL-3DV/SLAM3R-V2)**|
 |**2026-12-03**|**UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions**|Weisheng Gong et.al.|[2612.05393](http://arxiv.org/abs/2612.05393)|<span class="null">—</span>|

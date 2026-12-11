@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 97 papers, [archive 2026](./README.md)
+> 107 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Gaoxiang Zhao et.al.|[2612.17317](http://arxiv.org/abs/2612.17317)|<span class="null">—</span>|
+|**2026-12-10**|**Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead**|Jessica Bader et.al.|[2612.17284](http://arxiv.org/abs/2612.17284)|**[link](https://github.com/gmum/aot-cheat)**|
+|**2026-12-10**|**Understanding and Harnessing Latent Knowledge in Large Foundation Models**|Fei Shen et.al.|[2612.17246](http://arxiv.org/abs/2612.17246)|**[link](https://github.com/muzishen/Awesome-Latent-Knowledge)**|
+|**2026-12-10**|**DONK: Multiplayer World Models with Generative World State**|Guian Fang et.al.|[2612.17162](http://arxiv.org/abs/2612.17162)|**[link](https://github.com/Enderfga/DONK)**|
+|**2026-12-10**|**Real-Time VLAs with World Model Foresight**|Kangye Ji et.al.|[2612.17132](http://arxiv.org/abs/2612.17132)|**[link](https://github.com/ky-ji/WM4VLA)**|
+|**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126](http://arxiv.org/abs/2612.17126)|**[link](https://github.com/stephecw/JoLI)**|
+|**2026-12-10**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071](http://arxiv.org/abs/2612.17071)|<span class="null">—</span>|
+|**2026-12-10**|**PersistentMem: Continual 3D Memory for Long-Horizon Video World Models**|Jiaxing Yu et.al.|[2612.16990](http://arxiv.org/abs/2612.16990)|<span class="null">—</span>|
+|**2026-12-10**|**Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models**|Jiayi Zhou et.al.|[2612.16972](http://arxiv.org/abs/2612.16972)|<span class="null">—</span>|
+|**2026-12-10**|**When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models**|Dongquan Zheng et.al.|[2612.16738](http://arxiv.org/abs/2612.16738)|<span class="null">—</span>|
 |**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|**[link](https://github.com/PLAN-Lab/WDDQ)**|
 |**2026-12-03**|**Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients**|Tianhao Zang et.al.|[2612.06199](http://arxiv.org/abs/2612.06199)|<span class="null">—</span>|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|<span class="null">—</span>|
