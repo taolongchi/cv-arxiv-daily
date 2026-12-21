@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 117 papers, [archive 2026](./README.md)
+> 127 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics**|Avirup Das et.al.|[2612.31136](http://arxiv.org/abs/2612.31136)|<span class="null">—</span>|
+|**2026-12-18**|**A scalable architecture for learning economic world models**|Arnau Quera-Bofarull et.al.|[2612.31123](http://arxiv.org/abs/2612.31123)|<span class="null">—</span>|
+|**2026-12-18**|**Physiological world models need an explicit model of observation**|Nicholas Konz et.al.|[2612.31082](http://arxiv.org/abs/2612.31082)|<span class="null">—</span>|
+|**2026-12-18**|**ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback**|Zikai Wang et.al.|[2612.31059](http://arxiv.org/abs/2612.31059)|<span class="null">—</span>|
+|**2026-12-18**|**Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction**|Yunxuan Fang et.al.|[2612.30937](http://arxiv.org/abs/2612.30937)|<span class="null">—</span>|
+|**2026-12-18**|**Res-JEPA: Residual Prediction for Latent World Modeling**|Dongao Cai et.al.|[2612.30832](http://arxiv.org/abs/2612.30832)|<span class="null">—</span>|
+|**2026-12-18**|**Solis: Streaming Unified World Models for Robotic Interaction**|Chenming Zhang et.al.|[2612.30630](http://arxiv.org/abs/2612.30630)|<span class="null">—</span>|
+|**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|Keyu Ji et.al.|[2612.30626](http://arxiv.org/abs/2612.30626)|<span class="null">—</span>|
+|**2026-12-18**|**TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control**|Zhaoyang Liu et.al.|[2612.30622](http://arxiv.org/abs/2612.30622)|<span class="null">—</span>|
+|**2026-12-18**|**ForceWorld: A Force World Simulator with Visual and Force Feedback**|Yefei Chen et.al.|[2612.30334](http://arxiv.org/abs/2612.30334)|<span class="null">—</span>|
 |**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|<span class="null">—</span>|
 |**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011](http://arxiv.org/abs/2612.25011)|<span class="null">—</span>|
 |**2026-12-15**|**CSVR: Code as a World Simulator, Video Models as Real-Time Renderers**|Junhao Chen et.al.|[2612.25010](http://arxiv.org/abs/2612.25010)|<span class="null">—</span>|
