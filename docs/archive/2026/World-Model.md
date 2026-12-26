@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 127 papers, [archive 2026](./README.md)
+> 137 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|<span class="null">—</span>|
+|**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|<span class="null">—</span>|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|<span class="null">—</span>|
+|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](http://arxiv.org/abs/2612.41421)|<span class="null">—</span>|
+|**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents**|Yuanshuai Li et.al.|[2612.41331](http://arxiv.org/abs/2612.41331)|<span class="null">—</span>|
+|**2026-12-24**|**SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model**|Yuqi Chen et.al.|[2612.41259](http://arxiv.org/abs/2612.41259)|<span class="null">—</span>|
+|**2026-12-24**|**Spatial World Model: Spatially Structured Latent Dynamics and Planning**|Chi-Yao Huang et.al.|[2612.41156](http://arxiv.org/abs/2612.41156)|<span class="null">—</span>|
+|**2026-12-24**|**World2Code: Rethinking the Role of Video Diffusion in Code World Models**|Xuechen Wang et.al.|[2612.41084](http://arxiv.org/abs/2612.41084)|<span class="null">—</span>|
+|**2026-12-24**|**ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**|Bohao Liao et.al.|[2612.41074](http://arxiv.org/abs/2612.41074)|<span class="null">—</span>|
+|**2026-12-24**|**PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models**|Lngel Kyo et.al.|[2612.41052](http://arxiv.org/abs/2612.41052)|<span class="null">—</span>|
 |**2026-12-18**|**Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics**|Avirup Das et.al.|[2612.31136](http://arxiv.org/abs/2612.31136)|<span class="null">—</span>|
 |**2026-12-18**|**A scalable architecture for learning economic world models**|Arnau Quera-Bofarull et.al.|[2612.31123](http://arxiv.org/abs/2612.31123)|<span class="null">—</span>|
 |**2026-12-18**|**Physiological world models need an explicit model of observation**|Nicholas Konz et.al.|[2612.31082](http://arxiv.org/abs/2612.31082)|<span class="null">—</span>|
