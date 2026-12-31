@@ -1,8 +1,18 @@
 ## 3D Reconstruction (2026)
-> 132 papers, [archive 2026](./README.md)
+> 142 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477](http://arxiv.org/abs/2612.48477)|<span class="null">—</span>|
+|**2026-12-30**|**SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models**|Wanying Wang et.al.|[2612.47836](http://arxiv.org/abs/2612.47836)|<span class="null">—</span>|
+|**2026-12-30**|**Raster-Free View Synthesis with Point-Anchored Geometric Embeddings**|Daeyeon Kim et.al.|[2612.47825](http://arxiv.org/abs/2612.47825)|<span class="null">—</span>|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](http://arxiv.org/abs/2612.47553)|**[link](https://github.com/KunalChavan245/3D-scene-reconstruction-from-few-images)**|
+|**2026-12-29**|**The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models**|Sammam Mahdi et.al.|[2612.46169](http://arxiv.org/abs/2612.46169)|<span class="null">—</span>|
+|**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang et.al.|[2612.46116](http://arxiv.org/abs/2612.46116)|<span class="null">—</span>|
+|**2026-12-29**|**VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering**|Zhijie Zheng et.al.|[2612.45778](http://arxiv.org/abs/2612.45778)|<span class="null">—</span>|
+|**2026-12-28**|**Fast Active Reconstruction by Omnidirectional View**|Hao Hu et.al.|[2612.45434](http://arxiv.org/abs/2612.45434)|**[link](https://github.com/Insta360-Research-Team/FAR)**|
+|**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Vinayak Gupta et.al.|[2612.45341](http://arxiv.org/abs/2612.45341)|<span class="null">—</span>|
+|**2026-12-28**|**HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images**|Xin Zhang et.al.|[2612.44226](http://arxiv.org/abs/2612.44226)|<span class="null">—</span>|
 |**2026-12-24**|**GeoPlan: Geometric Foundation Model as a Planner**|Zanming Huang et.al.|[2612.41410](http://arxiv.org/abs/2612.41410)|<span class="null">—</span>|
 |**2026-12-24**|**Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging**|Adam Betis et.al.|[2612.40637](http://arxiv.org/abs/2612.40637)|<span class="null">—</span>|
 |**2026-12-23**|**Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention**|Sanjeev Manivannan et.al.|[2612.39658](http://arxiv.org/abs/2612.39658)|<span class="null">—</span>|
