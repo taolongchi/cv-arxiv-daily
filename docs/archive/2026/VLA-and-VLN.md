@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 150 papers, [archive 2026](./README.md)
+> 160 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Yoshihiro Sato et.al.|[2612.50728](http://arxiv.org/abs/2612.50728)|**[link](https://github.com/katsushi-ikeuchi/LFO-BTG)**|
+|**2026-12-31**|**StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies**|Xuji Zhang et.al.|[2612.50662](http://arxiv.org/abs/2612.50662)|<span class="null">—</span>|
+|**2026-12-31**|**Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes**|Marcin Spoczynski et.al.|[2612.50598](http://arxiv.org/abs/2612.50598)|<span class="null">—</span>|
+|**2026-12-31**|**SnakeVLA: A Vision-Language-Action Model for Snake Robots**|Yongdong Wang et.al.|[2612.50583](http://arxiv.org/abs/2612.50583)|<span class="null">—</span>|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu et.al.|[2612.50536](http://arxiv.org/abs/2612.50536)|<span class="null">—</span>|
+|**2026-12-31**|**ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies**|Jianyu Chen et.al.|[2612.50263](http://arxiv.org/abs/2612.50263)|<span class="null">—</span>|
+|**2026-12-31**|**ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation**|Wanyou Wang et.al.|[2612.50045](http://arxiv.org/abs/2612.50045)|<span class="null">—</span>|
+|**2026-12-31**|**MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera**|Hsuan-I Ho et.al.|[2612.49995](http://arxiv.org/abs/2612.49995)|<span class="null">—</span>|
+|**2026-12-31**|**Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models**|Weiming Song et.al.|[2612.49921](http://arxiv.org/abs/2612.49921)|<span class="null">—</span>|
+|**2026-12-31**|**Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving**|Parthib Roy et.al.|[2612.49912](http://arxiv.org/abs/2612.49912)|**[link](https://github.com/Mi3-Lab/driving-through-weather)**|
 |**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608](http://arxiv.org/abs/2612.48608)|<span class="null">—</span>|
 |**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Xiyue Xu et.al.|[2612.48454](http://arxiv.org/abs/2612.48454)|<span class="null">—</span>|
 |**2026-12-30**|**Interject: Measuring the Value of Interrupting a Robot Policy**|Ziying Song et.al.|[2612.48327](http://arxiv.org/abs/2612.48327)|<span class="null">—</span>|

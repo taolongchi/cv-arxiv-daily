@@ -1,8 +1,13 @@
 ## SLAM (2026)
-> 309 papers, [archive 2026](./README.md)
+> 314 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Tracking Between Frames: High-Rate On-Chip Motion Priors for Visual Odometry**|Bharghav Kota et.al.|[2612.50785](http://arxiv.org/abs/2612.50785)|<span class="null">—</span>|
+|**2026-12-31**|**Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches**|Tolga Demirdal et.al.|[2612.50580](http://arxiv.org/abs/2612.50580)|<span class="null">—</span>|
+|**2026-12-31**|**Heterogeneous Multi-Robot Air-Ground Collaborative SLAM**|Haichuan Li et.al.|[2612.50084](http://arxiv.org/abs/2612.50084)|<span class="null">—</span>|
+|**2026-12-31**|**Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook**|Kuo-Liang Chung et.al.|[2612.49991](http://arxiv.org/abs/2612.49991)|<span class="null">—</span>|
+|**2026-12-31**|**Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping**|Junlin Dai et.al.|[2612.49609](http://arxiv.org/abs/2612.49609)|<span class="null">—</span>|
 |**2026-12-30**|**Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World**|Yuanyang Zhang et.al.|[2612.47963](http://arxiv.org/abs/2612.47963)|**[link](https://github.com/zhangyuanyang21/IDEM-3DIS)**|
 |**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195](http://arxiv.org/abs/2612.46195)|<span class="null">—</span>|
 |**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang et.al.|[2612.46116](http://arxiv.org/abs/2612.46116)|<span class="null">—</span>|

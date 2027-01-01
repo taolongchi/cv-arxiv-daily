@@ -1,8 +1,16 @@
 ## World Model (2026)
-> 146 papers, [archive 2026](./README.md)
+> 154 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Reversed Action Effects in Driving World Models**|Jewel Benny et.al.|[2612.50937](http://arxiv.org/abs/2612.50937)|**[link](https://github.com/jewelben/reversed-action-effects)**|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734](http://arxiv.org/abs/2612.50734)|**[link](https://github.com/wyh-autonomy/PolarFlow)**|
+|**2026-12-31**|**Ontology World Models**|Jingyuan Wang et.al.|[2612.50332](http://arxiv.org/abs/2612.50332)|<span class="null">—</span>|
+|**2026-12-31**|**One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models**|Shubh Garg et.al.|[2612.49893](http://arxiv.org/abs/2612.49893)|<span class="null">—</span>|
+|**2026-12-31**|**FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning**|Yiqian Liang et.al.|[2612.49636](http://arxiv.org/abs/2612.49636)|<span class="null">—</span>|
+|**2026-12-30**|**ASTER: Interaction Pretraining for Video World Simulator**|Haoyang Li et.al.|[2612.49319](http://arxiv.org/abs/2612.49319)|<span class="null">—</span>|
+|**2026-12-30**|**OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control**|Zuojin Tang et.al.|[2612.49308](http://arxiv.org/abs/2612.49308)|**[link](https://github.com/primotion-ai/OpenLAM)**|
+|**2026-12-30**|**Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA**|Olivier Sagit et.al.|[2612.49238](http://arxiv.org/abs/2612.49238)|**[link](https://github.com/osagit/OS-JEPA)**|
 |**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815](http://arxiv.org/abs/2612.48815)|<span class="null">—</span>|
 |**2026-12-30**|**Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling**|Weiliang Huang et.al.|[2612.48805](http://arxiv.org/abs/2612.48805)|<span class="null">—</span>|
 |**2026-12-30**|**COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy**|Stefano Ferraro et.al.|[2612.48739](http://arxiv.org/abs/2612.48739)|<span class="null">—</span>|

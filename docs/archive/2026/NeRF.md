@@ -1,8 +1,9 @@
 ## NeRF (2026)
-> 185 papers, [archive 2026](./README.md)
+> 186 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Jiahua Dong et.al.|[2612.51197](http://arxiv.org/abs/2612.51197)|<span class="null">—</span>|
 |**2026-12-30**|**Weight-Space 3D Object Localization on Real-World NeRFs**|Azeez Abdikarim et.al.|[2612.49149](http://arxiv.org/abs/2612.49149)|<span class="null">—</span>|
 |**2026-12-30**|**Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images**|Duy-Khanh Ngo et.al.|[2612.47945](http://arxiv.org/abs/2612.47945)|<span class="null">—</span>|
 |**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](http://arxiv.org/abs/2612.47553)|**[link](https://github.com/KunalChavan245/3D-scene-reconstruction-from-few-images)**|

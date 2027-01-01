@@ -1,8 +1,10 @@
 ## Gaussian Splatting (2026)
-> 147 papers, [archive 2026](./README.md)
+> 149 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping**|Junlin Dai et.al.|[2612.49609](http://arxiv.org/abs/2612.49609)|<span class="null">—</span>|
+|**2026-12-30**|**Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks**|Jhojan Asdrubal Orozco Mompotes et.al.|[2612.49141](http://arxiv.org/abs/2612.49141)|<span class="null">—</span>|
 |**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844](http://arxiv.org/abs/2612.48844)|<span class="null">—</span>|
 |**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|<span class="null">—</span>|
 |**2026-12-30**|**Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting**|Yang Chen et.al.|[2612.48688](http://arxiv.org/abs/2612.48688)|<span class="null">—</span>|
